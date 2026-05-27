@@ -45,12 +45,7 @@ The **pacing metrics** where a "batch" is a small chunk of data processed at one
 ### 🧪 Validating and Testing
 The **final exam** where you grade the trained model on entirely unseen data to ensure it can generalize to the real world.
 
-### 🧠 An Neural Network Model
+### 🧠 A Neural Network Model
 The **software brain** resulting from training, combining the architecture, weights, and biases into a file ready to make smart predictions.
 
-### ♻️ Reusing Existing Network Architecture
-The **blueprint shortcut** of using proven, pre-designed layer structures built by experts instead of inventing a network from scratch.
-
-### 🔓 Using Available Open-Source
-The **code acceleration** of leveraging free, public frameworks like PyTorch or Hugging Face to build and deploy systems instantly.
 
