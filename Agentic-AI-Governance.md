@@ -37,7 +37,7 @@ Identify potential harms early and constrain the AI agent before deployment.
   - human takeover
   - rollback and incident response playbooks
 
-## Pillar 2: Human Accountable
+## Pillar 2: Human Accountability
 
 ### Objective
 Ensure a named human remains accountable for outcomes, even when AI acts autonomously.
