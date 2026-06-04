@@ -37,8 +37,6 @@ Identify potential harms early and constrain the AI agent before deployment.
   - human takeover
   - rollback and incident response playbooks
 
----
-
 ## Pillar 2: Human Accountable
 
 ### Objective
@@ -53,8 +51,6 @@ Ensure a named human remains accountable for outcomes, even when AI acts autonom
 - Require human approval for high-impact decisions.
 - Maintain decision and action logs for auditability.
 - Establish escalation paths and on-call ownership.
-
----
 
 ## Pillar 3: Technical Controls
 
@@ -81,8 +77,6 @@ Embed safeguards directly into system design and operations.
   - secrets management
   - change control
 
----
-
 ## Pillar 4: End-User Responsibility
 
 ### Objective
@@ -94,8 +88,6 @@ Make users informed participants in safe AI usage.
 - Provide guidance for verifying critical outputs.
 - Offer reporting and feedback channels for harmful or incorrect behavior.
 - Require escalation to human decision-makers for high-risk or uncertain cases.
-
----
 
 ## One-Page Implementation Checklist
 
@@ -109,16 +101,12 @@ Make users informed participants in safe AI usage.
 - [ ] Incident response and escalation workflows tested.
 - [ ] Audit logs retained and review cadence established.
 
----
-
 ## Suggested Governance Cadence
 
 - Weekly: operational review of alerts, incidents, and overrides.
 - Monthly: risk re-assessment for model or workflow changes.
 - Quarterly: red-team exercises and control effectiveness review.
 - On change: mandatory re-approval for major capability expansion.
-
----
 
 ## Practical Outcome
 
