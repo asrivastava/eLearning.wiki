@@ -2,8 +2,6 @@
 
 This page summarizes a practical 4-pillar governance approach for agentic AI systems, aligned to Singapore IMDA-style principles.
 
----
-
 ## Overview
 
 Agentic AI systems can plan and execute actions with limited human intervention. Governance should ensure these systems are safe, accountable, and trustworthy while still enabling innovation.
@@ -14,8 +12,6 @@ The four pillars are:
 2. Human Accountable
 3. Technical Controls
 4. End-User Responsibility
-
----
 
 ## Pillar 1: Assess and Bound Risks
 
