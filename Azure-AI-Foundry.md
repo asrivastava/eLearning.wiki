@@ -1,4 +1,4 @@
-# Azure AI Foundry
+# Microsoft Azure AI Foundry
 
 Azure AI Foundry is a unified platform to discover, evaluate, customize, and operationalize AI models and agents at enterprise scale.
 
